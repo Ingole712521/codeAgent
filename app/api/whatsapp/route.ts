@@ -65,8 +65,7 @@ export async function POST(request: NextRequest) {
     }
     console.log(' Sending message to Ollama...');
     console.log(' Ollama URL:', `${process.env.OLLAMA_API_URL}/api/generate`);
-    
-    // Try different model names in case the exact name differs
+    /// need to use the another way to explore image to text generation
     const possibleModels = ['llama3.2:3b', 'llama3.2', 'llama3.1', 'llama3', 'llama'];
     let aiResponse = 'No response from AI';
     
